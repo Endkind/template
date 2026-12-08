@@ -45,6 +45,7 @@ jobs:
             ["maintenance"]="f39c12:Codebase cleanup or non-feature updates"
             ["performance"]="f1c40f:Performance-related improvements"
             ["tests"]="1abc9c:Adding or updating tests"
+            ["update"]="6400d4:Dependency updates, version upgrades, and routine updates"
           )
 
           for name in "${!labels[@]}"; do
